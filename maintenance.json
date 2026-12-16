@@ -1,1 +1,7 @@
-{}
+{
+    "start":  "2026-12-17T08:00:00+01:00",
+    "end":  "2026-12-17T14:00:00+01:00",
+    "reason":  "Christmas server movement",
+    "blockPlay":  true,
+    "noticeMinutes":  60
+}
